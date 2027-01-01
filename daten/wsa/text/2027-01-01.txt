@@ -1,0 +1,1322 @@
+Wasserstandvorhersage des Wasserstraßen- und
+Schifffahrtsamtes Weser
+                           Stand:           Do 31.12.2026 07:15
+
+                                                             0    Anz. Pegel
+Hochwasser-                                 HSW                   0                      Keine Warnungen
+warnlage                                    HW I                  0
+                                            HW II                 0
+                                            HW III                0
+Wettersituation
+
+Für das Einzugsgebiet der Weser werden Niederschläg                                              e vorhergesagt.
+
+
+
+
+
+
+
+
+Voraussichtliche Entwicklung an den Talsperren
+
+Einstau an der Edertalsperre.
+Leichter Einstau an der Diemeltalsperre.
+
+
+
+
+
+
+
+
+Abgabenplanung
+
+Die Abgabe der Edertalsperre wirdauf 17 m³/s erhöht                                             .
+
+Die Abgabe der Diemeltalsperre wird auf 3 m³/s redu                                            ziert.
+
+
+
+
+
+Voraussichtliche Entwicklung der Wasserstände an de                                     r Oberweser
+Es ist mit steigenden Wasserständen auf der Oberwes                                             er zu rechnen.
+
+Der testweise Wintersparbetrieb wird in Abstimmung                                               mit dem RP Kassel fortgeführt.
+
+Die Abgabenplanung erfolgt aufgrund des Jahreswechse                                                ls am Montag, am Mittwoch und am
+Donnerstag.
+
+
+
+
+
+
+
+
+                                                                                                                                                                                         künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanz                                          Talsperre.xlsm                                                                 werden nicht berücksichtigt                        .
+    Alle Zeitangaben in              MEZ                                                       1 / 15                                                                    Alle Angaben ohne Gewähr
+Wasserstandsvorhersage                                                                                                                                                                                    Fahrwassertiefe
+Pegel Hann. Münden/WESER (km 0,650)                                                                                           W                                                                           = W - 17 cm
+
+
+
+
+
+
+
+     350
+
+
+     330
+
+
+     310
+
+
+     290
+
+
+     270
+
+
+     250
+
+
+     230
+
+
+     210
+
+
+     190
+
+
+     170
+
+
+     150
+       Fr 25.12.  Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.  Fr 01.01.  Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.  Mi 06.01.  Do 07.01.
+                        HMÜ ohne EderTsp                                            HannMünden W                                               Vorhersage                                                 Abschätzung
+                        letzter Abruf                                               Vorhersagetiefe                                            Stützungsziel 55,1 m3/s                                    HSW =410
+
+
+Wasserstandsvorhersage                                                                                                                                                                                    Fahrwassertiefe
+Pegel Wahmbeck/WESER (km 35,970)                                                                                              W                                                                           = W - 42 cm
+
+
+
+
+     380
+
+
+     360
+
+
+
+     340
+
+
+
+     320
+
+
+     300
+
+
+
+     280
+
+
+
+     260
+
+
+
+     240
+
+
+     220
+
+
+
+     200
+
+
+
+     180
+      Fr.25.12.  Sa.26.12.  So.27.12.  Mo.28.12.  Di.29.12.  Mi.30.                          12.  Do.31.12.  Fr.01.01.  Sa.02.01.  So.03.01.  Mo.04.01.  Di.                           05.01.  Mi.06.01.  Do.07.01.
+
+                      Wahmbeck W                               Vorhersage                            Abschätzung                             letzter Abruf                           Vorhersagetiefe                             HSW =435
+
+
+
+
+
+
+                                                                                                                                                                                                                       künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                                                                                       werden nicht berücksichtigt                               .
+    Alle Zeitangaben in                   MEZ                                                       2 / 15                                                                                         Alle Angaben ohne Gewähr
+Wasserstandsvorhersage                                                                                                                                                                                    Fahrwassertiefe
+Pegel Karlshafen/WESER (km 45,520)                                                                                             W                                                                          = W - 5 cm
+
+
+
+    350
+
+
+    330
+
+
+    310
+
+
+    290
+
+
+    270
+
+
+    250
+
+
+    230
+
+
+    210
+
+
+    190
+
+
+    170
+
+
+    150
+
+
+    130
+     Fr.25.12.  Sa.26.12.  So.27.12.  Mo.28.12.  Di.29.12.   Mi.30.                          12.  Do.31.12.  Fr.01.01.  Sa.02.01.  So.03.01.  Mo.04.01.  Di.                           05.01.   Mi.06.01.  Do.07.01.
+                      Karlshafen W                                                Vorhersage                                                  Abschätzung                                                 letzter Abruf
+                      Vorhersagetiefe                                             Stützungsziel 63,15 m3/s                                    HSW =410
+
+
+
+
+
+Wasserstandsvorhersage                                                                                                                                                                                    Fahrwassertiefe
+Pegel Höxter/WESER (km 69,620)                                                                                                 W                                                                          = W - 10 cm
+
+
+       370
+
+
+       350
+
+
+       330
+
+
+       310
+
+
+       290
+
+
+       270
+
+
+       250
+
+
+       230
+
+
+       210
+
+
+       190
+
+
+       170
+
+
+       150
+        Fr 25.12.  Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.  Mi 30.                          12.  Do 31.12.  Fr 01.01.  Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.  Mi 06.01.  Do 07.01.
+
+                         Höxter W                            Vorhersage                            Abschätzung                              letzter Abruf                           Vorhersagetiefe                              HSW =450
+
+
+
+
+
+
+                                                                                                                                                                                                                       künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                                                                                       werden nicht berücksichtigt                                .
+    Alle Zeitangaben in                   MEZ                                                       3 / 15                                                                                         Alle Angaben ohne Gewähr
+Wasserstandsvorhersage                                                                                                                                                                                 Fahrwassertiefe
+Pegel Bodenwerder/WESER (km 110,720)                                                                                         W                                                                         = W - 28 cm
+
+
+    380
+
+
+    360
+
+
+    340
+
+
+    320
+
+
+    300
+
+
+    280
+
+
+    260
+
+
+    240
+
+
+    220
+
+
+    200
+
+
+    180
+
+
+    160
+     Fr 25.12.  Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.  Fr 01.01.  Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.   Mi 06.01.  Do 07.01.
+
+                      Bodenwerder W                              Vorhersage                           Abschätzung                            letzter Abruf                          Vorhersagetiefe                            HSW =450
+
+
+
+Wasserstandsvorhersage                                                                                                                                                                                 Fahrwassertiefe
+Pegel Hameln-Wehrbergen/WESER (km 139,680)                                                                                                          W                                                  = W + 5 cm
+
+
+     400
+
+
+     380
+
+
+     360
+
+
+     340
+
+
+     320
+
+
+     300
+
+
+     280
+
+
+     260
+
+
+     240
+
+
+     220
+
+
+     200
+
+
+     180
+
+
+     160
+       Fr 25.12.  Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.  Mi 30.                          12.  Do 31.12.  Fr 01.01.  Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.  Mi 06.01.  Do 07.01.
+
+                         Hameln W                            Vorhersage                            Abschätzung                            letzter Abruf                           Vorhersagetiefe                             HSW =465
+
+
+
+
+
+
+                                                                                                                                                                                                                    künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                                                                                     werden nicht berücksichtigt                               .
+    Alle Zeitangaben in                   MEZ                                                       4 / 15                                                                                       Alle Angaben ohne Gewähr
+Wasserstandsvorhersage                                                                                                                                                                                   Fahrwassertiefe
+Pegel Rinteln/WESER (km 163,240)                                                                                              W                                                                          = W - xx cm
+
+
+
+     420
+
+
+     400
+
+
+     380
+
+
+     360
+
+
+     340
+
+
+     320
+
+
+     300
+
+
+     280
+
+
+     260
+
+
+     240
+
+
+     220
+
+
+     200
+
+
+     180
+      Fr 25.12.  Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.  Mi 30.                          12.  Do 31.12.  Fr 01.01.  Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.  Mi 06.01.  Do 07.01.
+
+                               Rinteln W                          Vorhersage                           Abschätzung                            letzter Abruf                          Vorhersagetiefe                             HSW =485
+
+
+
+Wasserstandsvorhersage                                                                                                                                                                                   Fahrwassertiefe
+Pegel Vlotho/WESER (km 184,010)                                                                                               W                                                                          = W - xx cm
+
+
+
+   420
+
+
+   400
+
+
+   380
+
+
+   360
+
+
+   340
+
+
+   320
+
+
+   300
+
+
+   280
+
+
+   260
+
+
+   240
+
+
+   220
+
+
+   200
+
+
+   180
+    Fr 25.12.   Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.   Fr 01.01.   Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.   Mi 06.01.  Do 07.01.
+
+
+
+                              Vlotho W                          Vorhersage                            Abschätzung                            letzter Abruf                           Vorhersagetiefe                             HSW =485
+
+
+
+
+
+
+                                                                                                                                                                                                                      künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                                                                                       werden nicht berücksichtigt                               .
+    Alle Zeitangaben in                   MEZ                                                       5 / 15                                                                                         Alle Angaben ohne Gewähr
+Wasserstandsvorhersage                                                                                                                                                                                  Fahrwassertiefe
+Pegel Porta/WESER (km 198,360)                                                                                               W                                                                          = W - 31 cm
+
+
+
+
+    400
+
+
+    380
+
+
+    360
+
+
+    340
+
+
+    320
+
+
+    300
+
+
+    280
+
+
+    260
+
+
+    240
+
+
+    220
+
+
+    200
+      Fr 25.12.  Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.  Fr 01.01.  Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.   Mi 06.01.  Do 07.01.
+
+                        Porta W                          Vorhersage                             Abschätzung                             letzter Abruf                           Vorhersagetiefe                              HSW =480
+
+
+Wasserstandsvorhersage                                                                                                                                                       Fahrwassertiefe
+Pegel Petershagen/WESER (km 215,780)                                                                                         W                                               = W - xx cm
+
+
+
+
+
+   550
+
+
+   530
+
+
+   510
+
+
+   490
+
+
+   470
+
+
+   450
+
+
+   430
+
+
+   410
+
+
+   390
+
+
+   370
+
+
+   350
+
+
+   330
+      Fr 25.12.  Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.  Fr 01.01.  Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.  Mi 06.01.  Do 07.01.
+
+                     Petershagen W                              Vorhersage                           Abschätzung                            letzter Abruf                          Vorhersagetiefe                             HSW =645
+
+
+
+
+
+
+
+                                                                                                                                                                                                                    künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                                                                                     werden nicht berücksichtigt                               .
+    Alle Zeitangaben in                   MEZ                                                       6 / 15                                                                                       Alle Angaben ohne Gewähr
+Wasserstandsvorhersage                                                                                                                                                         Fahrwassertiefe
+Pegel Stolzenau/WESER (km 243,420)                                                                                            W                                                = W - xx cm
+
+
+
+ 430
+
+
+ 420
+
+
+ 410
+
+
+ 400
+
+
+ 390
+
+
+ 380
+
+
+ 370
+
+
+ 360
+
+
+ 350
+
+
+ 340
+
+
+ 330
+
+
+ 320
+
+
+ 310
+
+
+ 300
+  Fr 25.12.   Sa 26.12.  So 27.12.  Mo 28.12.   Di 29.12.   Mi 30.                          12.  Do 31.12.   Fr 01.01.   Sa 02.01.  So 03.01.  Mo 04.01.   Di                            05.01.   Mi 06.01.   Do 07.01.
+
+                      Stolzenau W                             Vorhersage                            Abschätzung                             letzter Abruf                           Vorhersagetiefe                              HSW =550
+
+
+
+Wasserstandsvorhersage                                                                                                                                                         Fahrwassertiefe
+Pegel Liebenau/WESER (km 256,000)                                                                                             W                                                = W - xx cm
+
+   400
+
+
+   380
+
+
+   360
+
+
+   340
+
+
+   320
+
+
+   300
+
+
+   280
+
+
+   260
+
+
+   240
+
+
+   220
+
+
+   200
+
+
+   180
+
+
+   160
+
+
+   140
+      Fr 25.12.  Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.  Fr 01.01.  Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.   Mi 06.01.  Do 07.01.
+
+                      Liebenau W                             Vorhersage                            Abschätzung                              letzter Abruf                           Vorhersagetiefe                              HSW =535
+
+
+
+
+
+
+
+                                                                                                                                                                                                                      künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                                                                                       werden nicht berücksichtigt                               .
+    Alle Zeitangaben in                   MEZ                                                       7 / 15                                                                                         Alle Angaben ohne Gewähr
+Wasserstandsvorhersage                                                                                                                                                         Fahrwassertiefe
+Pegel Nienburg/WESER (km 268,180)                                                                                             W                                                = W - xx cm
+
+
+
+
+  500
+
+
+  490
+
+
+  480
+
+
+  470
+
+
+  460
+
+
+  450
+
+
+  440
+
+
+  430
+
+
+  420
+
+
+  410
+
+
+  400
+
+
+  390
+
+
+  380
+
+
+  370
+   Fr 25.12.   Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.   Fr 01.01.   Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.   Mi 06.01.  Do 07.01.
+
+                       Nienburg W                            Vorhersage                             Abschätzung                             letzter Abruf                          Vorhersagetiefe                              HSW =600
+
+Wasserstandsvorhersage                                                                                                                                                         Fahrwassertiefe
+Pegel Drakenburg/WESER (km 278,880)                                                                                           W                                                = W - xx cm
+
+
+    540
+
+
+    520
+
+
+    500
+
+
+    480
+
+
+    460
+
+
+    440
+
+
+    420
+
+
+    400
+
+
+    380
+
+
+    360
+
+
+    340
+
+
+    320
+
+
+    300
+
+
+    280
+
+
+    260
+      Fr 25.12.   Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.  Fr 01.01.   Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.   Mi 06.01.  Do 07.01.
+
+                       Drakenburg W                              Vorhersage                           Abschätzung                             letzter Abruf                          Vorhersagetiefe                             HSW =695
+
+
+
+
+
+
+
+
+                                                                                                                                                                                                                      künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                                                                                       werden nicht berücksichtigt                               .
+    Alle Zeitangaben in                   MEZ                                                       8 / 15                                                                                         Alle Angaben ohne Gewähr
+Wasserstandsvorhersage                                                                                                                                                         Fahrwassertiefe
+Pegel Hoya/WESER (km 298,400)                                                                                                 W                                                = W - xx cm
+
+
+
+
+
+
+
+    470
+
+
+    460
+
+
+    450
+
+
+    440
+
+
+    430
+
+
+    420
+
+
+    410
+
+
+    400
+
+
+    390
+
+
+    380
+
+
+    370
+
+
+    360                 Hoya Q                           Vorhersage                              Abschätzung                             letzter Abruf                            Vorhersagetiefe                               HSW =590
+      Fr 25.12.   Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.  Fr 01.01.   Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.   Mi 06.01.  Do 07.01.
+
+Wasserstandsvorhersage                                                                                                                                                         Fahrwassertiefe
+Pegel Dörverden/WESER (km 308,950)                                                                                            W                                                = W - xx cm
+
+
+
+
+
+    520
+
+
+    500
+
+
+    480
+
+
+    460
+
+
+    440
+
+
+    420
+
+
+    400
+
+
+    380
+
+
+    360
+
+
+    340
+
+
+    320
+
+
+    300
+
+
+    280
+
+
+    260
+      Fr 25.12.   Sa 26.12.  So 27.12.  Mo 28.12.  Di 29.12.   Mi 30.                          12.  Do 31.12.  Fr 01.01.   Sa 02.01.  So 03.01.  Mo 04.01.  Di                            05.01.   Mi 06.01.  Do 07.01.
+
+                       Dörverden Q                             Dörverden Q                            Abschätzung                             letzter Abruf                          Vorhersagetiefe                             HSW =710
+
+
+
+
+
+
+                                                                                                                                                                                                                       künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                                                                                       werden nicht berücksichtigt                               .
+    Alle Zeitangaben in                   MEZ                                                       9 / 15                                                                                         Alle Angaben ohne Gewähr
+            151,0                                                                Inhalt der Edertalsperre
+
+            146,0
+
+            141,0
+
+            136,0
+
+            131,0
+
+            126,0
+
+            121,0
+
+            116,0
+                                                                                                                                115,2
+            111,0                                                                                                                110,0
+
+            106,0
+
+            101,0
+
+              96,0
+
+              91,0
+
+              86,0
+                   Fr 25.12. Sa 26.12. So 27.12. Mo 28.12. Di 29.12. Mi 30.                          12. Do 31.12. Fr 01.01. Sa 02.01. So 03.01. Mo 04.01. Di                            05.01. Mi 06.01. Do 07.01.
+
+
+                                                  Langjähriges Mittel                       Schneevolumen                             HW-Schutzraum                            Vollfüllung
+                                                  Inhalt gemessen                           Inhalt gerechnet            Zeit          markierte Inhalte                        letzter Abruf
+
+                                               langjähriges Mittel aktuell:                                                   110,0               Mio. m³                                5,1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        17,00                                                            Inhalt der Diemeltalsperre
+
+
+        16,50
+
+
+        16,00
+
+
+        15,50
+
+
+        15,00
+                                                                                                                               14,85
+
+        14,50
+
+
+        14,00
+
+
+        13,50
+
+
+        13,00
+
+
+        12,50
+
+
+        12,00
+               Fr 25.12.  Sa 26.12. So 27.12. Mo 28.12. Di 29.12.  Mi 30.                          12. Do 31.12. Fr 01.01.  Sa 02.01. So 03.01. Mo 04.01. Di                            05.01.  Mi 06.01. Do 07.01.
+
+                  Langjähriges Mittel                                          HW-Schutzraum                            Zeit                 Vollfüllung                                                   Inhalt gemessen
+                  Inhalt gerechnet                                             markierte Inhalte                                             letzter Abruf
+                                               langjähriges Mittel aktuell:                                                       10,8          Mio. m³                              4,10
+
+
+                                                                                                                                                                                                                künftige Niederschläge
+HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                                                                                     werden nicht berücksichtigt                               .
+Alle Zeitangaben in                  MEZ                                                      10 / 15                                                                                        Alle Angaben ohne Gewähr
+240,00                                                         Wasserstand der Edertalsperre
+
+
+239,00
+
+
+238,00
+
+
+237,00
+
+
+236,00                                                                                                                         236,07
+
+                                                                                                                               235,39
+235,00
+
+
+234,00
+
+
+233,00
+
+
+232,00
+
+
+231,00
+
+
+230,00
+         Fr 25.12   Sa 26.12   So 27.12   Mo 28.12   Di 29.12   Mi 30.12   Do                              31.12   Fr 01.01   Sa 02.01   So 03.01   Mo 04.01   Di 05.01   Mi 06.                             01   Do 07.01
+
+                       Langjähriges Mittel                                                                 HW-SchutzraumZeit                                                                   Vollstau
+                       Wasserstand gerechnet                                                               markierte Wasserstände                                                              letzter Abruf
+
+
+
+
+
+
+
+
+
+
+
+
+
+375,00                                                         Wasserstand der Diemeltalsperre
+
+
+374,50
+
+
+374,00
+
+
+373,50
+
+
+373,00
+                                                                                                                               372,85
+
+372,50
+
+
+372,00
+
+
+371,50
+
+
+371,00
+
+
+370,50
+
+
+370,00
+         Fr 25.12   Sa 26.12   So 27.12   Mo 28.12   Di 29.12   Mi 30.12   Do                              31.12   Fr 01.01   Sa 02.01   So 03.01   Mo 04.01   Di 05.01   Mi 06.                             01   Do 07.01
+
+                        Langjähriges Mittel                                                                 HW-SchutzraumZeit                                                                  Vollstau
+                        Wasserstand gerechnet                                                               markierte Wasserstände                                                             letzter Abruf
+
+
+
+
+
+
+
+
+                                                                                                                                                                                                                      künftige Niederschläge
+ HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanz                                          Talsperre.xlsm                                                                                               werden nicht berücksichtigt                                .
+ Alle Zeitangaben in                   MEZ                                                      11 / 15                                                                                           Alle Angaben ohne Gewähr
+Wasserstandsvorhersage des Wasserstraßen-
+und Schifffahrtsamtes Weser
+
+Die Wasserstandsvorhersage basiert auf einfacher Üb                         ertragungsfunktion, die die Entwicklung an den jewe                        iligen
+obenliegenden Pegeln berücksichtigt. Hierbei wird v                       ersucht mit Hilfe von Stellgrößen die hochgerechnet                       en Werte
+mit den Messwerten  zur Deckung zu bringen. Eine Ni                         ederschlags-Abflussbeziehung wird nicht berücksicht                        igt.
+
+Für die Hochrechnung werden teils gemessene Werte,                            teils in die Zukunft hochgerechnete Werte verwendet                         .
+
+Die Hochrechnung der Wasserstände (Werte in der Zuk                            unft) werden mit Hilfe einer einfachen, fallenden e                     -Funktion
+abgeschätzt.
+
+Da nur die aktuell gemessene Situation an den Gewäs                          sern eingeht, ist die Vorhersagetiefe abhängig von                       den
+aktuell gültigen Wellenlaufgeschwindigkeiten.
+
+Bei der Darstellung gibt es drei unterschiedliche B                    ereiche:
+
+Bereich 1: vor dem letztem Abruf
+
+          Dieser Bereich dient der Kalibrierung der gewählten                        Übertragungsfunktion.
+
+Bereich 2: nach dem letzten Abruf bis zur Vorhersaget                                    iefe
+
+          Bei diesem Bereich wird der Wasserstand rein aus de                         n oberliegenden Pegeln
+          mit Hilfe der Übertragungsfunktion berechnet.
+
+Bereich 3: Abschätzung
+
+          Hier wird der Wasserstand aus den hochgerechneten W                            asserständen an den
+          jeweiligen Pegeln berechnet.
+
+Die zu erwartende Genauigkeit ist natürlich für die                      aus den direkt obenliegenden Pegeln berechneten
+Wasserstände am besten, die tatsächliche Vorhersage                          dauer am geringsten.
+
+Bei Hochrechnungen aus den weit oben liegenden Pege                            ln können die nahen, lokalen Zuflüsse nur unzureich                       end
+berücksichtigt werden.
+
+Die Interpretation der Ergebnisse muss diesen Umsta                         nd berücksichtigen. Da der Niederschlag nicht berüc                       ksichtigt
+wird, wird nicht berechnet, wie hoch der Spitzenwas                       serstand sein wird, sondern welcher Wasserstand in                         der
+Zukunft voraussichtlich NICHT unterschritten wird.                       Tatsächlich kann der Wasserstand durch Niederschläg                          e höher
+ausfallen, wie berechnet. Bei einer ablaufenden Wel                       le, die durch Niederschlag verursacht wurde, wird d                      er
+Wasserstand eher überschätzt.
+
+Ergänzung:
+Ab dem 7.12.2011 wurde die Wasserstandsvorhersage v                                         erbessert. Es fließen die Abflussvorhersagen
+für die Fulda aus dem LARSIM Modell des Hessischen                                      Landesamtes für Naturschutz, Umwelt und
+Geologie (HLNUG) ein.                    Für die Werra liegen solche Vorhersagen seit dem 19.1                                               1.2014 ebenfalls vor.
+Für die restlichen Teileinzugsgebiete gilt nach wie                                vor: "Niederschläge werden nicht berücksichtigt".
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                     künftige Niederschläge
+    HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanz                                          Talsperre.xlsm                                                             werden nicht berücksichtigt                       .
+    Alle Zeitangaben in             MEZ                                                      12 / 15                                                                 Alle Angaben ohne Gewähr
+                            Letzter Abruf:                    31.12.26 07:15
+
+ungefähre Wellenlaufzeiten
+ ab Affoldern nach                                               Tage                Stunden
+Guntershausen                                                          0        09:00              9,00
+Bonaforth                                                              0        15:00           15,00
+Hann. Münden                                                           0        16:24           16,40
+Wahmbeck                                                               0        23:24           23,40
+Karlshafen                                                             1        02:24           26,40
+Höxter                                                                 1        08:24           32,40
+Bodenwerder                                                            1        16:24           40,40
+Hameln                                                                 1        19:24           43,40
+Rinteln                                                                2        03:24           51,40
+Vlotho                                                                 2        09:24           57,40
+Porta                                                                  2        15:24           63,40
+Petershagen                                                            2        17:24           65,40
+Stolzenau                                                              2        19:24           67,40
+Liebenau                                                               2        22:24           70,40
+Nienburg                                                               3        00:24           72,40
+Drakenburg                                                             3        04:24              76,4
+
+                                       Abgabenplanung Edertalsperre
+                                                           Datum                                                 Abgabe
+                                              Do 31.12.2026 10:00                                                17 m³/s
+                                               Fr 01.01.2027 10:00                                               17 m³/s
+                                               Sa 02.01.2027 10:00                                               17 m³/s
+                                              So 03.01.2027 10:00                                                17 m³/s
+                                              Mo 04.01.2027 10:00                                                14 m³/s
+                                       Abgabenplanung Diemeltalsperre
+                                                           Datum                                                 Abgabe
+
+                                              Do 31.12.2026 11:00                                               3,0 m³/s
+                                               Fr 01.01.2027 11:00                                              3,0 m³/s
+                                               Sa 02.01.2027 11:00                                              3,0 m³/s
+
+                                                   EDERTALSPERRE                                                      DIEMELTALSPERRE
+
+
+                        100%                                                              100%
+                          90%                                                               90%
+                          80%                                                               80%
+                          70%                                                               70%
+                          60%                                                               60%
+                          50%                                                               50%
+                          40%                                                               40%
+                          30%                                                               30%
+                          20%                                                               20%
+                          10%                                                               10%
+                             0%                                                                0%
+                                                 Füllung                                                           Füllung
+           Füllungsgrad                            57,2%                             Füllungsgrad                            74,2%
+                      Füllung               115,2 Mio m³                                        Füllung                14,8 Mio m³
+                  Zulauf(        * )           46,0 m³/s                                    Zulauf(        * )            4,2 m³/s
+                Zulauf(       **   )           49,6 m³/s                                  Zulauf(       **   )            3,4 m³/s
+(*) aus Bilanz (Änderung des Volumens und der Abgab                           e)
+
+(**) Zufluss an Zuflusspegeln gemessen
+                                                                                                                                                                 künftige Niederschläge
+   HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanz                                          Talsperre.xlsm                                           werden nicht berücksichtigt                 .
+   Alle Zeitangaben in          MEZ                                                      13 / 15                                                  Alle Angaben ohne Gewähr
+Ansprechpartner bei Hochwasser:
+Hessen
+HLNUG                               http://www.hlnug.de/
+
+RP-Kassel                           http://www.rp-kassel.hessen.de/                                       0561 - 106 3590 oder 01706367897
+                                                                                                          0561 - 106 2830
+Niedersachsen und NRW (Weser)
+NLWKN                               http://www.nlwkn.niedersachsen.de
+                                    05121/509 - 0
+                                    www.pegelonline.nlwkn.niedersachsen.de
+HWVZ                                0800 000 7898   uehwd@nlwkn.niedersachsen.de
+bzw. die örtlich zuständigen Kreis- und Ortsbehörden
+
+Überschreitung von Grenzwerten innerhalb der nächsten 24 Stunden
+                                       HW I             HW II            HW III           HSW I            HSW II            W max              W min
+                                                                                                                              in 24 h            in 24 h
+Affoldern                                 110                                                                                        17                         Q m³/s
+Rotenburg (HE)                            400              430                470                                                  196                          cm
+Rotenburg (NI)                            360              400                470                                                                               cm
+Guntershausen (HE)                        380              410                450                              290                 183                          cm
+Guntershausen (NI)                        320              370                420                                                                               cm
+Bonaforth                                 380              430                480                              390                 259                          cm
+Heldra                                    320              380                430                                                  239                          cm
+Allendorf                                 300              350                410                              280                 188                          cm
+Letzter Heller                            320              370                460                                                  265                          cm
+Hann. Münden (HE)                         500              570                650                              410                       205  221               cm
+Hann. Münden (NI)                         400              470                510                                                                               cm
+Wahmbeck                                  420              480                530                              435                 240               231        cm
+Karlshafen                                390              440                480                              410                 211               204        cm
+Höxter                                    440              500                600                              450                 223               217        cm
+Bodenwerder                               440              470                530                              450                 236               231        cm
+Hameln-Wehrb.                             450              500                550                              465                 236               227        cm
+Rinteln                                   440              500                560                              485                 262               255        cm
+Vlotho                                    450              500                550                              485                 270               262        cm
+Porta                                     450              500                550             430              480                 306               296        cm
+Petershagen                               590              650                710             600              645                 464               450        cm
+Stolzenau                                 500              560                590             500              550                 364               357        cm
+Liebenau                                  510              570                630             490              535                 270               242        cm
+Nienburg                                  550              600                650             600              600                 433               419        cm
+Drakenburg                                610              670                740             650              695                 418               380        cm
+Hoya                                      550              600                650             590              590                 402               384        cm
+Dörverden                                 650              700                750             660              710                 398               352        cm
+Intschede                                 580              620                680             560              610                 232                          cm
+
+Legende
+HW: Hochwasserwarnstufen
+HSW: höchster Schifffahrtswasserstand
+(NI): Niedersachsen
+(HE): Hessen
+W min und W max beziehen sich auf die erwarteten Grenzwerte innerhalb der nächsten
+24 h ab letzten Abruf. Ob es sich dabei um steigende oder fallende Wasserstände handelt,
+muss der Ganglinie entnommen werden.
+
+
+
+
+
+
+
+
+                                                                                                                                                        künftige Niederschläge
+   HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                            werden nicht berücksichtigt               .
+   Alle Zeitangaben in        MEZ                                                      14 / 15                                            Alle Angaben ohne Gewähr
+Parametersätze                                                    31.12.2026
+                                      Faktor             const.                dt           MinQ               Exp              dExp                 Q  m            q  m
+                                            -                 -                 h            m³/s                 -                 -              m³/s          l/s/km²
+Schmittlotheim                                                                                                                                     43,5             36,2
+Edertalsperre                          1,113                                                  1,0           0,0000              0,010
+Wilhelmsbrücke                                                                                                                                      1,5             39,7
+Kotthausen                                                                                                                                          2,7             56,5
+Diemeltalsperre                        1,367                                                                          m³
+Rotenburg                              1,179              -5,23              9,00             4,0           0,0400              0,020                27,1           10,7
+Grebenau                               1,176               1,76              3,00             0,1           0,0400              0,020                26,7            9,0
+Affoldern                              1,180               0,00              9,00                                                                       4,8          3,3
+Guntershausen                          1,089               2,07              6,00            18,0           0,0340              0,025                43,9            6,9
+Bonaforth                              1,000              -4,79              1,40            21,7           0,0340              0,030                51,2            7,4
+Heldra                                 1,201             -10,38              6,00             1,0           0,0500              0,015                66,0           15,3
+Allendorf                              1,062               4,58              9,00             1,0           0,0500              0,015                69,3           13,4
+Letzter Heller                         1,000               0,00              1,50            21,7           0,0340              0,030                76,2           13,9
+Hann. Münden                           1,045               2,10              7,00            22,5           0,0359              0,030              123,5             9,9
+Wahmbeck                               0,957               6,62              3,00            25,6           0,0359              0,025              129,5            10,0
+Helmarshausen                                                                                 3,5           0,0359              0,025                20,4           11,6
+Karlshafen                             1,048              -0,48              6,00            31,2           0,0359              0,025              149,3            10,1
+Höxter                                 1,027              -4,43              8,00            33,2           0,0359              0,025              156,2            10,1
+Bodenwerder                            1,073              11,96              3,00            29,7           0,0359              0,025              152,8             9,6
+Hameln-Wehrb.                          1,017              -0,76              8,00            43,8           0,0359              0,025              174,0            10,2
+Rinteln                                1,013               4,89              6,00            43,8           0,0359              0,025              170,7             9,8
+Vlotho                                 1,011              -8,14              6,00            49,3           0,0359              0,025              173,3             9,8
+Porta                                  1,023              10,12              2,00            41,7           0,0359              0,025              193,8            10,1
+Petershagen                            1,013               0,53              2,00            53,7           0,0359              0,030              204,0            10,4
+Stolzenau                              1,003             -25,73              3,00            55,0           0,0359              0,030              210,7            10,6
+Liebenau                               1,096              27,46              2,00            29,4           0,0359              0,010              183,8             9,2
+Nienburg                               1,005              -2,20              4,00            59,7           0,0359              0,010              228,0            10,5
+Drakenburg                             1,006             -19,38              6,00            57,7           0,0359              0,010              220,7            10,1
+Hoya                                   1,005              -2,20              5,00            38,7           0,0359              0,010              203,7             9,2
+Dörverden                              1,006             -19,38              6,00            57,7           0,0359              0,010              206,3             9,3
+
+                                                           -31,01
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                         künftige Niederschläge
+   HW-Wellenberechnung2026-12-31bisDrakenburgMitBilanzTalsperre.xlsm                                                                             werden nicht berücksichtigt               .
+   Alle Zeitangaben in        MEZ                                                      15 / 15                                             Alle Angaben ohne Gewähr
